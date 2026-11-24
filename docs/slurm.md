@@ -43,8 +43,8 @@ Add dependencies to multiple jobs
 ```sh
 scontrol \
   update \
-    jobid=$(echo {15882..15893} | tr ' ' ',')
-    dependency=afterok:15754:15756:15757:15758:15765:15766:15767:15740:15743
+    jobid=$(seq -s, 15882 15893) \
+    dependency=afterok:$(seq -s: 15754 15766)
 ```
 
 Change the time limit.
