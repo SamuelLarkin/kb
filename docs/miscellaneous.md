@@ -146,6 +146,23 @@ awk \
 grep --text --line-regexp --invert-match --fixed-strings --file=$testset_filename
 ```
 
+## `find`
+
+### Remove Leading `./`
+
+Use `-printf '%P\n'` (GNU Find): This is the most robust method for removing the prefix while keeping the relative path structure.
+The `%P` format specifier prints the file's name with the starting-point prefix removed.
+
+```sh
+find . -type f -printf '%P\n'
+```
+
+Or create a function to always apply `-printf '%P\n'`
+
+```sh
+find() { command find "$@" -printf '%P\n'; }
+```
+
 ## GNU parallel a la Spark
 
 ```sh
