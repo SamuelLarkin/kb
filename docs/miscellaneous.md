@@ -443,3 +443,11 @@ This command grants the user the following specific NFSv4 permissions:
 - y: Synchronous I/O.
 
 This configuration effectively provides read/write access for data and attributes, append/create capabilities for files and subdirectories, and ACL management (reading the ACL), but it does not include execute permissions (x) or delete permissions (d/D).
+
+## `sed`
+
+Capture digits.
+
+```sh
+sed -E 's/[^0-9]*([0-9]+).*/\1/'
+```
