@@ -8,7 +8,7 @@ NOTE you MUST add `--include='*/'` to let rsync at least visit all directories.
 ```sh
 rsync \
   -Parzu \
-  -m \
+  --prune-empty-dirs \
   --include='*/' \
   --include='*/run_mlm.config' \
   --include='*/trainer.py' \
@@ -43,7 +43,7 @@ rsync \
 ```sh
 rsync \
   -Parzu \
-  -m \
+  --prune-empty-dirs \
   --include='*/' \
   --include='*/expt_config' \
   --include='*/model_config.yaml' \
