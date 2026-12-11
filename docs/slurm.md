@@ -418,7 +418,7 @@ srun \
 
 ### Request Full GPU
 
-`--gres=gpu:nvidia_h100:1` to explicitly request the full resources of an NVIDIA H100.
+`--gres=gpu:nvidia_h100:1` or `--gpus-per-task=nvidia_h100:1` to explicitly request the full resources of an NVIDIA H100.
 
 `--gres=gpu:1` will provide you with the first available GPU resource which may be a MIG profile or a full H100, depending upon resource availability.
 
